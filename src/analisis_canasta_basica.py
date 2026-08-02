@@ -5,8 +5,6 @@ Trabajo Práctico - Álgebra Lineal Computacional (UBA)
 
 @author: Rocio Dominguez
 
-Nota: las rutas de lectura de los CSV asumen que este script se corre desde la
-raíz del repo, con los archivos en la carpeta data/.
 """
 
 import pandas as pd

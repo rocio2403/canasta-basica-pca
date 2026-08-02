@@ -59,7 +59,5 @@ Python · Pandas · NumPy · Scikit-learn (K-Means) · Matplotlib · Seaborn
 
 ---
 
-Este Trabajo Práctico fue asignado originalmente como trabajo en pareja para la cursada. El desarrollo completo del análisis, la implementación del PCA/SVD y el código fueron realizados por **Rocío Domínguez**.
-
 **Autora:** Rocío Domínguez — Estudiante de Ciencia de Datos (UBA)
 [Portfolio](https://rociodominguez.vercel.app/) · [LinkedIn](https://linkedin.com/in/rociojdominguez)
